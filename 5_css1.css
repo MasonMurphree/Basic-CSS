@@ -1,0 +1,67 @@
+body {
+    background-color: lightblue;
+
+}
+
+h1 {
+    color: black;
+    text-align: center;
+    font-size: 50px;
+}
+
+p {
+    font-size: 12px;
+}
+
+#paragraph2 {
+    line-height: 1.8;
+    background-color: white;
+    width: 53%;
+    border: 5px solid green;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    margin: 20px;
+}
+
+p.blue {
+    padding: 15px;
+    background-color: darkblue;
+    color: white;
+}
+
+ol li {
+    list-style-type: decimal-leading-zero;
+}
+
+a {
+    color: blue;
+
+}
+
+a.school {
+    color: darkred;
+}
+
+
+
+
+table,
+td,
+th {
+    font-size: 12px;
+    border: 1px solid;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: lightgrey;
+    color: black;
+}
+
+td {
+    background-color: white;
+    color: black;
+    padding: 7px;
+}
